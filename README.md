@@ -1,14 +1,17 @@
 # Technical Exercise
 
-(SERVER-SIDE-RENDERING)
+## SERVER-SIDE-RENDERING
+
 In this project, I created a Tinder-like web application for cats with the integration of CATAAS API.
 You can swipe left and right or click the buttons to make your choice.
 
 ## Running via hosted website
 
 (Cannot run via webhost)
-Check HTML version:
-https://adib-aris.github.io/Tinder-Like-App-for-cats-HTML-/
+
+## Check HTML version:
+
+https://github.com/adib-aris/Tinder-Like-App-for-cats-HTML-
 
 ## Running locally
 
